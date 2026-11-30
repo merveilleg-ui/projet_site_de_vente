@@ -1,8 +1,7 @@
 # JOKEYS
 
-**Stylé de la tête aux clés !**
 
-JOKEYS est une boutique en ligne de porte-clés fictif. Le site propose un catalogue, des comptes clients, un panier et des commandes, ainsi que des fonctions communautaires autour des articles.
+JOKEYS est une boutique en ligne de porte-clés fictive. Le site propose un catalogue, des comptes clients, un panier et des commandes, ainsi que des fonctions communautaires autour des articles.
 
 ## Fonctionnalités
 
@@ -29,17 +28,6 @@ JOKEYS est une boutique en ligne de porte-clés fictif. Le site propose un catal
 5. Ouvrez `http://localhost/JOKEYS/` dans votre navigateur. Si le dossier du projet porte un autre nom, adaptez l'URL.
 
 `jokeys.sql` fournit le schéma initial ainsi que des données de démonstration. Pour une base déjà créée qui ne contient pas encore les tables d'interactions, `migration_interactions.sql` est à exécuter une seule fois. Ne l'exécutez pas après une installation neuve ayant déjà importé `jokeys.sql`.
-
-## Modèle de modération
-
-Le site utilise `filtre/poids.json`. Le fichier `filtre/train_tfidf.py` permet de le régénérer à partir des fichiers de `filtre/sampled_train/` et du fichier `annotations_metadata.csv` à la racine du projet. Cette étape est facultative pour lancer le site si le fichier de poids fourni est présent.
-
-Pour réentraîner le modèle depuis la racine du projet :
-
-```powershell
-python -m pip install numpy scikit-learn
-python filtre/train_tfidf.py
-```
 
 ## Avant un déploiement
 
