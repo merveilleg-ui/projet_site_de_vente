@@ -28,6 +28,7 @@ JOKEYS est une boutique en ligne de porte-clés fictive. Le site propose un cata
 5. Ouvrez `http://localhost/JOKEYS/` dans votre navigateur. Si le dossier du projet porte un autre nom, adaptez l'URL.
 
 `jokeys.sql` fournit le schéma initial ainsi que des données de démonstration. Pour une base déjà créée qui ne contient pas encore les tables d'interactions, `migration_interactions.sql` est à exécuter une seule fois. Ne l'exécutez pas après une installation neuve ayant déjà importé `jokeys.sql`.
+Pour une base existante, exécutez également `migration_checkout_snapshots.sql` une fois afin que les vérifications de prix Stripe puissent conserver l'instantané du panier payé. Si cette base ne possède pas encore les colonnes Stripe, exécutez d'abord `migration_stripe.sql`.
 
 ## Avant un déploiement
 
